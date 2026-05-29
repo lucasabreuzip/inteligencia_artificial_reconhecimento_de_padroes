@@ -1,0 +1,7 @@
+﻿Modelo,Media,DesvioPadrao,MaiorValor,MenorValor
+MQO Tradicional,0.7562,0.05,0.8871,0.5968
+Gaussiano Tradicional,0.8245,0.0457,0.9355,0.6774
+Gaussiano Cov. Iguais,0.8375,0.0419,0.9516,0.6935
+Gaussiano Mat. Agregada,0.8371,0.0419,0.9677,0.6935
+Friedman (lam=0.6),0.8331,0.044,0.9516,0.6774
+Bayes Ingenuo,0.7793,0.0462,0.9032,0.629
