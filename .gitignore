@@ -1,0 +1,34 @@
+# --- Configuração local do Claude / IDE ---
+.claude/
+.vscode/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# --- Artefatos de build do LaTeX ---
+*.aux
+*.bbl
+*.blg
+*.out
+*.toc
+*.log
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# --- Relatório ---
+relatorio/
+
+# --- Sistema operacional ---
+.DS_Store
+Thumbs.db
